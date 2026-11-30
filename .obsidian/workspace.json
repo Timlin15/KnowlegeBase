@@ -98,7 +98,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "dex",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -119,7 +119,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -249,7 +250,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "b444d13b87b3eadd",
+  "active": "c7b956d9d1309286",
   "lastOpenFiles": [
     "总结/26组会/WAM 诊断.md",
     "总结/SIMPLE 触觉适配.md",
